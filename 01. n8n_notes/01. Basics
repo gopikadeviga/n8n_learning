@@ -1,5 +1,8 @@
 01. What is n8n?
           n8n is a (source-available) workflow-automation platform for connecting apps, 
-     APIs, databases, and AI tools using visual “nodes.
+     APIs, databases, and AI tools using visual nodes.
+
+You build workflows that run on schedules, via webhooks, triggers (like “new row in Google Sheets”),
+or manually.
 
 
