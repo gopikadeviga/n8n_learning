@@ -9,3 +9,5 @@ Trigger (when something happens) → Process (data handling, conditions) → Act
 
 Core Building Blocks:
 Workflows → The complete automation process (like a flowchart)
+
+Nodes → The individual building blocks (Google Sheets, Email, HTTP request, etc.)
