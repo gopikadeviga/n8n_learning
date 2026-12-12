@@ -5,4 +5,5 @@
 You build workflows that run on schedules, via webhooks, triggers (like “new row in Google Sheets”),
 or manually.
 
+Trigger (when something happens) → Process (data handling, conditions) → Action (what should happen next).
 
