@@ -13,3 +13,5 @@ Workflows → The complete automation process (like a flowchart)
 Nodes → The individual building blocks (Google Sheets, Email, HTTP request, etc.)
 
 Triggers → Nodes that start a workflow (e.g., new row in a spreadsheet, receiving an email).
+
+Actions → What happens after a trigger (e.g., send a message, update a record).
