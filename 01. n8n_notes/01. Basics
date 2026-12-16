@@ -22,4 +22,4 @@ Data Flow in n8n:
 
 ->Data is passed as JSON objects.
 ->You can access parts of this data later using expressions (for example: {{$json["email"]}}).
-->
+->This makes workflows dynamic and reusable, instead of being hardcoded.
