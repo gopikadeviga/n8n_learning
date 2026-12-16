@@ -21,4 +21,5 @@ Executions → Every time a workflow runs, it’s called an execution.
 Data Flow in n8n: 
 
 ->Data is passed as JSON objects.
+->You can access parts of this data later using expressions (for example: {{$json["email"]}}).
 ->
