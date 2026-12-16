@@ -17,3 +17,5 @@ Triggers → Nodes that start a workflow (e.g., new row in a spreadsheet, receiv
 Actions → What happens after a trigger (e.g., send a message, update a record).
 
 Executions → Every time a workflow runs, it’s called an execution.
+
+Data Flow in n8n: 
