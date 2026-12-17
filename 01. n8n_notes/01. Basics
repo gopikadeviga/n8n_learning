@@ -34,3 +34,4 @@ You can sign up, log in, and start building your first workflow in a matter of m
      Cons: Your data is processed on n8n’s servers, which may not be suitable for highly sensitive information. 
            Costs can also increase as your workflow execution volume grows.
 
+Self-Hosted n8n:
