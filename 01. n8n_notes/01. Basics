@@ -23,3 +23,7 @@ Data Flow in n8n:
 ->Data is passed as JSON objects.
 ->You can access parts of this data later using expressions (for example: {{$json["email"]}}).
 ->This makes workflows dynamic and reusable, instead of being hardcoded.
+
+n8n Cloud
+The cloud version is the simplest and fastest way to get started. The n8n team manages all the underlying infrastructure, including servers, updates, and security patches. 
+You can sign up, log in, and start building your first workflow in a matter of minutes.
