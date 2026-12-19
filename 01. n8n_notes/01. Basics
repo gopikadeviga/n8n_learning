@@ -17,7 +17,7 @@ Triggers → Nodes that start a workflow (e.g., new row in a spreadsheet, receiv
 Actions → What happens after a trigger (e.g., send a message, update a record).
 
 Executions → Every time a workflow runs, it’s called an execution.
-
+ 
 Data Flow in n8n: 
 
 ->Data is passed as JSON objects.
@@ -38,4 +38,5 @@ Self-Hosted n8n:
 This approach gives you maximum control over your data, your workflows, and your long-term costs.
 
       Pros: Complete data privacy and control, predictable costs based on your server, and the freedom to customize your environment with any additional tools you need.
-      Cons: 
+      Cons: You are responsible for the initial setup, ongoing maintenance, and security of the server. While n8n is straightforward to deploy (often as a simple Docker container), 
+            this option requires a baseline level of technical comfort with the command line.
