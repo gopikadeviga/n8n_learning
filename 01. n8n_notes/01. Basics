@@ -46,5 +46,8 @@ This approach gives you maximum control over your data, your workflows, and your
  2. Key Features- Open source- Visual workflow builder- Supports integrations- Can run locally or cloud3. 
  
  Basic Terms
- Workflow:
- automation processNode: individual stepTrigger: starts workflowAction: performs taskExecution: running workflow4.
+ Workflow: automation process
+ Node: individual step
+ Trigger: starts workflow
+ Action: performs task
+ Execution: running workflow
