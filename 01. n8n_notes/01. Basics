@@ -40,3 +40,11 @@ This approach gives you maximum control over your data, your workflows, and your
       Pros: Complete data privacy and control, predictable costs based on your server, and the freedom to customize your environment with any additional tools you need.
       Cons: You are responsible for the initial setup, ongoing maintenance, and security of the server. While n8n is straightforward to deploy (often as a simple Docker container), 
             this option requires a baseline level of technical comfort with the command line.
+
+ What is n8n?
+ n8n is a workflow automation tool used to connect apps and automate tasks.
+ 2. Key Features- Open source- Visual workflow builder- Supports integrations- Can run locally or cloud3. 
+ 
+ Basic Terms
+ Workflow:
+ automation processNode: individual stepTrigger: starts workflowAction: performs taskExecution: running workflow4.
