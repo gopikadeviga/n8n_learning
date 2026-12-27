@@ -42,8 +42,7 @@ This approach gives you maximum control over your data, your workflows, and your
             this option requires a baseline level of technical comfort with the command line.
 
  What is n8n?
- n8n is a workflow automation tool used to connect apps and automate tasks.
- 2. Key Features- Open source- Visual workflow builder- Supports integrations- Can run locally or cloud3. 
+ n8n is a workflow automation tool used to connect apps and automate tasks. 
  
  Basic Terms
  Workflow: automation process
